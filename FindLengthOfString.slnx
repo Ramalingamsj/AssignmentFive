@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CompareStrings/CompareStrings.csproj" />
+  <Project Path="CountAllData/CountAllData.csproj" />
+  <Project Path="CountWords/CountWords.csproj" />
+  <Project Path="FindLengthOfString/FindLengthOfString.csproj" />
+  <Project Path="ReverseString/ReverseString.csproj" />
+  <Project Path="SubString/SubString.csproj" />
+</Solution>
